@@ -1,0 +1,17 @@
+[project]
+name = "blobber"
+version = "0.1.0"
+description = "blob tracking with opencv python"
+readme = "README.md"
+authors = [
+    { name = "zyqunix", email = "e@fbi.one" }
+]
+requires-python = ">=3.14"
+dependencies = []
+
+[project.scripts]
+py = "py:main"
+
+[build-system]
+requires = ["uv_build>=0.13.5,<0.14.0"]
+build-backend = "uv_build"
