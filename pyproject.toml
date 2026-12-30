@@ -7,11 +7,19 @@ authors = [
     { name = "zyqunix", email = "e@fbi.one" }
 ]
 requires-python = ">=3.14"
-dependencies = []
+dependencies = [
+    "opencv-python",
+    "numpy",
+    "pillow",
+]
 
 [project.scripts]
-py = "py:main"
+blob = "blob:main"
 
 [build-system]
 requires = ["uv_build>=0.13.5,<0.14.0"]
 build-backend = "uv_build"
+
+[tool.uv.build-backend]
+module-name = "blob"
+module-root = ""
